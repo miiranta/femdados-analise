@@ -1,0 +1,13 @@
+tipo,bolsistas_ano,evadidos,taxa_pct,no_grafico
+BAEF - Bolsa Auxílio Estudo Formação,265,5,1.89,False
+BAM - Bolsa Auxílio Moradia,10981,285,2.6,True
+BAS - Bolsa Auxílio Social,17815,458,2.57,True
+BAT - Benefício de Auxílio Transporte,5951,120,2.02,True
+BITA - Bolsa Isenção Taxa Alimentação,6711,187,2.79,True
+Emergência,1844,59,3.2,True
+Emergência - Alimentação,3167,108,3.41,True
+PME - Programa de Moradia Estudantil - Casa,5106,165,3.23,True
+PME - Programa de Moradia Estudantil - Estúdio,161,6,3.73,False
+Profis,1700,215,12.65,False
+"Unicamp, todos os estudantes (EDAT)",140392,8463,6.03,True
+O que o painel mostra para bolsistas (divide por todos os estudantes),140392,870,0.62,False
