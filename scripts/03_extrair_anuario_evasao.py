@@ -8,7 +8,7 @@ from statistics import median
 COLS = ["ing", "ing_abandono", "ing_remanejados", "ing_cancel_unicamp", "ing_transferidos", "ing_total",
         "mat", "mat_abandono", "mat_remanejados", "mat_cancel_unicamp", "mat_transferidos", "mat_total"]
 MARK = re.compile(r"\((D|N|I|D/N)\)")
-NUM = re.compile(r"(?<![\w,.%])(\d{1,3}(?:\.\d{3})+|\d+|-)(?![\w,%])")
+NUM = re.compile(r"(?<![\w,.%])(\d{1,3}(?:[.,]\d{3})+|\d+|-)(?![\w,%])")
 HEADER_WORDS = ("EVASÃO", "ABANDONO", "INGRESSANTES", "CANCELADO", "REMANEJADOS", "PERÍODO", "UNIDADES",
                 "(REGULARES)", "PELO ALUNO", "UNICAMP (3)", "OUTRAS INST", "MATRICULADOS", "TRANSFERIDOS",
                 "Fonte:", "GRADUAÇÃO E PÓS", "Tabela", "CN =", "Consideradas", "Processo Seletivo", "de vaga")
@@ -25,7 +25,7 @@ def page_texts(pdf: Path, ano_base: int):
             yield p, t
 
 def to_int(tok: str) -> int:
-    return 0 if tok == "-" else int(tok.replace(".", ""))
+    return 0 if tok == "-" else int(tok.replace(".", "").replace(",", ""))
 
 def parse_page(text: str):
     lines = text.split("\n")
